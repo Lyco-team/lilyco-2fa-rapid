@@ -1,0 +1,9 @@
+[project]
+name = "lilyco-2fa-rapid"
+
+[http]
+max_body_bytes = 16384
+
+[resources]
+max_text_bytes = 200
+page_size = 40

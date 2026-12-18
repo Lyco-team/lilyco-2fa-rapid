@@ -1,0 +1,15 @@
+# Set an HTTPS origin (no path) to publish only the two static overview pages.
+# These values are public. Never put account, API or session data here.
+origin = ""
+
+[en]
+language = "English"
+title = "Lilyco Rapid"
+description = "Lilyco Rapid generates a Rust API and a web workspace from typed resources."
+body = "Define a resource in Rust to make its data available through a documented HTTP API. The workspace supports creating, searching, editing and deleting records."
+
+[zh-CN]
+language = "简体中文"
+title = "Lilyco Rapid"
+description = "Lilyco Rapid 根据类型化资源生成 Rust API 和 Web 工作台。"
+body = "用 Rust 定义资源后，可以通过带文档的 HTTP 接口访问数据。工作台支持创建、搜索、编辑和删除记录。"

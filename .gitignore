@@ -1,0 +1,7 @@
+node_modules
+web/dist
+worker/dist
+.wrangler
+.dev.vars
+wrangler.local.json
+pkg/

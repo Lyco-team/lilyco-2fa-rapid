@@ -1,0 +1,15 @@
+{
+  "name": "rapid-cloudflare",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@simplewebauthn/server": "^14.2.1",
+    "jose": "6.3.1",
+    "smol-toml": "1.6.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261217.1",
+    "typescript": "^7.1.2",
+    "wrangler": "4.171.0"
+  }
+}

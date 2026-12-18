@@ -1,0 +1,32 @@
+{
+  "name": "lilyco-2fa-rapid",
+  "main": "index.mjs",
+  "compatibility_date": "2026-10-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": {
+    "directory": "../web/dist",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "html_handling": "none"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "lilyco-2fa",
+      "database_id": "df8a4ca8-f7b2-4a7d-9373-ec970d41d7d9"
+    }
+  ],
+  "routes": [
+    { "pattern": "2fa.lilyco42.top", "custom_domain": true }
+  ],
+  "vars": {
+    "ACCESS_TEAM": "",
+    "ACCESS_AUD": "",
+    "APP_ORIGIN": "https://2fa.lilyco42.top",
+    "RP_ID": "2fa.lilyco42.top",
+    "RP_NAME": "Lilyco",
+    "LILYCO_ISSUER": "https://moji.lilyco42.top/api/lilyco",
+    "LILYCO_CLIENT_ID": "2fa"
+  }
+}
